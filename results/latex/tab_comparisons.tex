@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Differences in PR-AUC, with 95\% intervals. The lines with and without sensors or physics are XGBoost.}
+\label{tab:comparisons}
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lrcrcrc@{}}
+\toprule
+ & \multicolumn{2}{c}{Test} & \multicolumn{2}{c}{Later} & \multicolumn{2}{c}{Both} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Comparison & diff. & interval & diff. & interval & diff. & interval \\
+\midrule
+XGBoost $-$ group rate & $+0.35$ & \mbox{[$+0.28$, $+0.43$]} & $+0.37$ & \mbox{[$+0.26$, $+0.47$]} & $+0.36$ & \mbox{[$+0.30$, $+0.42$]} \\
+XGBoost $-$ delay rule & $+0.12$ & \mbox{[$+0.05$, $+0.18$]} & $+0.10$ & \mbox{[$+0.02$, $+0.18$]} & $+0.12$ & \mbox{[$+0.07$, $+0.17$]} \\
+with $-$ without sensors & $+0.17$ & \mbox{[$+0.08$, $+0.26$]} & $+0.32$ & \mbox{[$+0.22$, $+0.41$]} & $+0.22$ & \mbox{[$+0.15$, $+0.28$]} \\
+with $-$ without physics & $-0.01$ & \mbox{[$-0.02$, $+0.00$]} & $-0.01$ & \mbox{[$-0.02$, $+0.01$]} & $-0.01$ & \mbox{[$-0.02$, $-0.00$]} \\
+deep MLP $-$ XGBoost & $-0.01$ & \mbox{[$-0.05$, $+0.02$]} & $-0.00$ & \mbox{[$-0.05$, $+0.03$]} & $-0.01$ & \mbox{[$-0.04$, $+0.02$]} \\
+TabPFN $-$ XGBoost & $-0.02$ & \mbox{[$-0.04$, $+0.01$]} & $+0.00$ & \mbox{[$-0.03$, $+0.03$]} & $-0.01$ & \mbox{[$-0.03$, $+0.01$]} \\
+\bottomrule
+\end{tabular}
+\end{table}

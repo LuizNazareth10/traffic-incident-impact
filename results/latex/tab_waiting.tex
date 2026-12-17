@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Waiting some minutes after the warning before the prediction. Med.\ and Sum are the delay that passes during the wait, per incident with impact and in total (vehicle-hours). \% is its share of all the delay.}
+\label{tab:waiting}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{5}{c}{Test period} & \multicolumn{5}{c}{Later period} \\
+\cmidrule(lr){2-6}\cmidrule(l){7-11}
+Wait & PR & ROC & Med. & Sum & \% & PR & ROC & Med. & Sum & \% \\
+\midrule
+0 min & 0.68 & 0.90 & 0.0 & 0 & 0 & 0.71 & 0.91 & 0.0 & 0 & 0 \\
+5 min & 0.79 & 0.92 & 2.4 & 491 & 8 & 0.83 & 0.94 & 3.7 & 279 & 8 \\
+10 min & 0.84 & 0.94 & 5.2 & 1,033 & 16 & 0.90 & 0.97 & 7.6 & 603 & 18 \\
+15 min & 0.89 & 0.96 & 8.4 & 1,557 & 24 & 0.93 & 0.99 & 11.8 & 930 & 28 \\
+\bottomrule
+\end{tabular}
+\end{table}

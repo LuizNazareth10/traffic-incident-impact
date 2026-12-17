@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Three incidents of the test period and their five most similar past incidents. The model says yes from a probability of \Threshold{}.}
+\label{tab:cases}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Result & Type & Hour & Section & Delay & Drop & Prob. & Similar past \\
+ &  &  & (km) & (s) & (\%) &  & with impact \\
+\midrule
+hit & stopped vehicle & 13:05 & 2.8 & 73 & $-22$ & 0.64 & 0 of 5 \\
+miss & obstruction & 2:00 & 1.5 & 33 & $11$ & 0.25 & 1 of 5 \\
+false alarm & accident & 13:03 & 1.9 & 116 & $82$ & 0.93 & 2 of 5 \\
+\bottomrule
+\end{tabular}
+\end{table}

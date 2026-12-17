@@ -1,0 +1,11 @@
+{
+ "speed_files": 11312,
+ "raw_gb": 12.074606374,
+ "readings": 179287551,
+ "values_missing_pct": 38.57674836488532,
+ "silver_gb": 1.833601145,
+ "situation_reads": 11311,
+ "raw_messages_gb": 0.094834438,
+ "messages": 333110,
+ "sensors": 88600
+}

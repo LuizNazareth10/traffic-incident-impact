@@ -1,0 +1,4 @@
+case,incident,category,hour,section_km,delay_max_10min_s,largest_drop_pct,probability,past_with_impact,past_types
+hit,I06998,stopped vehicle,13.1,2.7837434840350985,73.31810914218187,-21.571743846084956,0.64192,0,"stopped vehicle, stopped vehicle, stopped vehicle, stopped vehicle, stopped vehicle"
+miss,I06860,obstruction,2.0166666666666666,1.4814249581226997,33.306923651254664,10.50227962128104,0.25204095,1,"accident, accident, obstruction, obstruction, obstruction"
+false alarm,I06991,accident,13.05,1.8634882642455566,116.03798046989168,81.63887461604537,0.9324527,2,"accident, accident, obstruction, accident, accident"

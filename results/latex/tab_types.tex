@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Scores of XGBoost by type of incident and period of the day. Rate is the PR-AUC of the group rate.}
+\label{tab:types}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{5}{c}{Test period} & \multicolumn{5}{c}{Later period} \\
+\cmidrule(lr){2-6}\cmidrule(l){7-11}
+Group & $n$ & Impact & Rate & PR & ROC & $n$ & Impact & Rate & PR & ROC \\
+\midrule
+all incidents & 852 & 147 & 0.33 & 0.68 & 0.90 & 526 & 67 & 0.34 & 0.71 & 0.91 \\
+\midrule
+accident & 289 & 92 & 0.39 & 0.74 & 0.87 & 139 & 44 & 0.41 & 0.80 & 0.85 \\
+obstruction & 478 & 48 & 0.14 & 0.58 & 0.86 & 285 & 16 & 0.10 & 0.58 & 0.96 \\
+stopped vehicle & 85 & 7 & 0.15 & 0.59 & 0.92 & 102 & 7 & 0.22 & 0.55 & 0.83 \\
+\midrule
+peak hours & 439 & 113 & 0.36 & 0.75 & 0.87 & 167 & 46 & 0.40 & 0.79 & 0.88 \\
+other hours & 413 & 34 & 0.13 & 0.48 & 0.90 & 359 & 21 & 0.13 & 0.53 & 0.89 \\
+\bottomrule
+\end{tabular}
+\end{table}

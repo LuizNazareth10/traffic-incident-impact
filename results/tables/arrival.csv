@@ -1,0 +1,7 @@
+period,features,pr_auc,roc_auc
+test,joined by arrival,0.6776521579417838,0.8951126549910744
+test,"joined by measurement, reported",0.749545423133579,0.9124716553287981
+test,"joined by measurement, in use",0.6533433469100679,0.8825975780383076
+later,joined by arrival,0.7127304883473609,0.9148700939745716
+later,"joined by measurement, reported",0.8153775090034082,0.9422170194777746
+later,"joined by measurement, in use",0.7260274379406654,0.9113907586251747

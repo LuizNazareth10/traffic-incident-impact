@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{Impact, with the message and the sensors. Val.\ is the PR-AUC in the validation. Acc., Pr.\ and Re.\ are accuracy, precision and recall in \%.}
+\label{tab:impact}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{6}{c}{Test period} & \multicolumn{6}{c}{Later period} \\
+\cmidrule(lr){3-8}\cmidrule(l){9-14}
+Model & Val. & PR & ROC & Acc. & Pr. & Re. & F1 & PR & ROC & Acc. & Pr. & Re. & F1 \\
+\midrule
+always no & -- & 0.17 & 0.50 & 83 & -- & 0 & -- & 0.13 & 0.50 & 87 & -- & 0 & -- \\
+group rate & 0.29 & 0.33 & 0.73 & 70 & 32 & 63 & 0.42 & 0.34 & 0.80 & 78 & 32 & 66 & 0.43 \\
+delay rule & 0.53 & 0.56 & 0.82 & 81 & 46 & 69 & 0.56 & 0.60 & 0.85 & 88 & 51 & 67 & 0.58 \\
+\midrule
+linear & 0.60 & 0.64 & 0.88 & 83 & 51 & 78 & 0.62 & 0.71 & 0.90 & 90 & 59 & 66 & 0.62 \\
+kNN & 0.58 & 0.61 & 0.87 & 80 & 46 & 80 & 0.58 & 0.68 & 0.90 & 89 & 54 & 75 & 0.63 \\
+tree & 0.53 & 0.51 & 0.85 & 81 & 47 & 70 & 0.57 & 0.63 & 0.88 & 88 & 52 & 67 & 0.59 \\
+forest & 0.60 & 0.66 & 0.88 & 83 & 51 & 79 & 0.62 & \textbf{0.73} & 0.92 & 90 & 59 & 76 & 0.66 \\
+XGBoost & 0.61 & \textbf{0.68} & 0.90 & 81 & 47 & 84 & 0.60 & 0.71 & 0.91 & 88 & 52 & 70 & 0.60 \\
+MLP & 0.57 & 0.63 & 0.87 & 81 & 47 & 73 & 0.57 & 0.69 & 0.90 & 88 & 52 & 64 & 0.58 \\
+deep MLP & 0.62 & 0.67 & 0.88 & 85 & 54 & 73 & 0.62 & 0.71 & 0.91 & 90 & 62 & 67 & 0.64 \\
+TabPFN & \textbf{0.63} & 0.66 & 0.89 & 84 & 52 & 78 & 0.62 & 0.71 & 0.91 & 90 & 59 & 69 & 0.63 \\
+\bottomrule
+\end{tabular}
+\end{table}

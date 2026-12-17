@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "incident-impact"
+version = "1.0.0"
+description = "Which traffic incident warnings will cost time? Pipeline, data and models."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "duckdb==1.4.5",
+  "joblib>=1.4",
+  "numpy==2.5.1",
+  "pandas==2.3.3",
+  "pyarrow==22.0.0",
+  "requests==2.34.2",
+  "scikit-learn==1.9.1",
+  "scipy==1.18.1",
+  "xgboost==3.4.1",
+]
+
+[project.optional-dependencies]
+tabpfn = ["tabpfn==10.3.0"]
+figures = ["matplotlib==3.11.2"]
+dev = ["pytest==9.1.1", "ruff==0.16.0"]
+
+[project.scripts]
+incident-impact = "incident_impact.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+pythonpath = [".", "src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"experiments/figures.py" = ["E501"]
+"experiments/tables.py" = ["E501"]

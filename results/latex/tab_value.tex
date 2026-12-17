@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{Share of the vehicle-hours (\%) found in the first warnings of the list, for four ways of ordering it. Best is the order that knows the answer.}
+\label{tab:value}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Test period} & \multicolumn{4}{c}{Later period} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Warnings & Rate & Rule & XGB & Best & Rate & Rule & XGB & Best \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{All the delay}} \\
+first 10\% & 21 & 29 & \textbf{37} & 68 & 38 & 43 & \textbf{54} & 85 \\
+first 20\% & 44 & 54 & \textbf{57} & 89 & 63 & 61 & \textbf{74} & 96 \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Delay above the usual of the place}} \\
+first 10\% & 23 & 29 & \textbf{36} & 77 & 37 & 41 & \textbf{53} & 90 \\
+first 20\% & 49 & 52 & \textbf{57} & 94 & 62 & 58 & \textbf{71} & 99 \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Delay before the warning}} \\
+first 10\% & 16 & 60 & \textbf{72} & 98 & 64 & 82 & \textbf{85} & 100 \\
+first 20\% & 62 & \textbf{91} & 87 & 100 & 78 & 96 & \textbf{99} & 100 \\
+\bottomrule
+\end{tabular}
+\end{table}

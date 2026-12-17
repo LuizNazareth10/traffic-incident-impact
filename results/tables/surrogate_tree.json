@@ -1,0 +1,74 @@
+{
+ "size": 2171,
+ "alert": 0.23859972362966375,
+ "feature": "delay_max_10min_s",
+ "limit": 17.64069175720215,
+ "yes": {
+  "size": 1649,
+  "alert": 0.06549423893268648,
+  "feature": "category_accident",
+  "limit": 0.5,
+  "yes": {
+   "size": 1313,
+   "alert": 0.012185833968012186,
+   "feature": "delay_before_start_s",
+   "limit": 19.605116844177246,
+   "yes": {
+    "size": 1290,
+    "alert": 0.007751937984496124
+   },
+   "no": {
+    "size": 23,
+    "alert": 0.2608695652173913
+   }
+  },
+  "no": {
+   "size": 336,
+   "alert": 0.27380952380952384,
+   "feature": "largest_drop_pct",
+   "limit": 8.90614938735962,
+   "yes": {
+    "size": 238,
+    "alert": 0.12184873949579832
+   },
+   "no": {
+    "size": 98,
+    "alert": 0.6428571428571429
+   }
+  }
+ },
+ "no": {
+  "size": 522,
+  "alert": 0.7854406130268199,
+  "feature": "largest_drop_pct",
+  "limit": 21.226581573486328,
+  "yes": {
+   "size": 186,
+   "alert": 0.5376344086021505,
+   "feature": "hour",
+   "limit": 17.983332633972168,
+   "yes": {
+    "size": 137,
+    "alert": 0.6788321167883211
+   },
+   "no": {
+    "size": 49,
+    "alert": 0.14285714285714285
+   }
+  },
+  "no": {
+   "size": 336,
+   "alert": 0.9226190476190477,
+   "feature": "section_km",
+   "limit": 0.5150737464427948,
+   "yes": {
+    "size": 20,
+    "alert": 0.35
+   },
+   "no": {
+    "size": 316,
+    "alert": 0.9588607594936709
+   }
+  }
+ }
+}

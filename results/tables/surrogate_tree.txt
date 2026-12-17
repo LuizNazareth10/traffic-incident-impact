@@ -1,0 +1,24 @@
+same decision: test 0.886, later 0.926
+
+|--- delay_max_10min_s <= 17.6
+|   |--- category_accident <= 0.5
+|   |   |--- delay_before_start_s <= 19.6
+|   |   |   |--- weights: [1280.0, 10.0] class: False
+|   |   |--- delay_before_start_s >  19.6
+|   |   |   |--- weights: [17.0, 6.0] class: False
+|   |--- category_accident >  0.5
+|   |   |--- largest_drop_pct <= 8.9
+|   |   |   |--- weights: [209.0, 29.0] class: False
+|   |   |--- largest_drop_pct >  8.9
+|   |   |   |--- weights: [35.0, 63.0] class: True
+|--- delay_max_10min_s >  17.6
+|   |--- largest_drop_pct <= 21.2
+|   |   |--- hour <= 18.0
+|   |   |   |--- weights: [44.0, 93.0] class: True
+|   |   |--- hour >  18.0
+|   |   |   |--- weights: [42.0, 7.0] class: False
+|   |--- largest_drop_pct >  21.2
+|   |   |--- section_km <= 0.5
+|   |   |   |--- weights: [13.0, 7.0] class: False
+|   |   |--- section_km >  0.5
+|   |   |   |--- weights: [13.0, 303.0] class: True

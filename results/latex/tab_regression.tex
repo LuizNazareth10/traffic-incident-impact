@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{The two targets in vehicle-hours, with all features. Val.\ is the error in the validation (log scale, lower is better), Err.\ is the median absolute error in vehicle-hours and $2\times$ is the share (\%) of predictions between half and twice the measured value.}
+\label{tab:regression}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{5}{c}{Hours lost before the warning} & \multicolumn{5}{c}{Total delay} \\
+\cmidrule(lr){2-6}\cmidrule(l){7-11}
+ & & \multicolumn{2}{c}{Test} & \multicolumn{2}{c}{Later} & & \multicolumn{2}{c}{Test} & \multicolumn{2}{c}{Later} \\
+Model & Val. & Err. & $2\times$ & Err. & $2\times$ & Val. & Err. & $2\times$ & Err. & $2\times$ \\
+\midrule
+group median & -- & 0.32 & 27 & 0.28 & 33 & -- & 13.7 & 60 & 15.4 & 46 \\
+linear & 0.225 & 0.27 & 46 & 0.17 & 55 & 0.609 & 16.0 & 59 & 13.5 & 66 \\
+kNN & 0.231 & 0.30 & 38 & 0.16 & 55 & 0.661 & 15.5 & 60 & 14.0 & 57 \\
+tree & 0.261 & 0.21 & 44 & 0.17 & 46 & 0.635 & 16.9 & 59 & 16.5 & 64 \\
+forest & 0.226 & 0.17 & 48 & 0.14 & 60 & 0.612 & 15.4 & 61 & 13.4 & 57 \\
+XGBoost & 0.218 & 0.20 & 46 & 0.18 & 55 & 0.605 & 14.4 & 63 & 11.7 & 60 \\
+MLP & 0.242 & 0.36 & 38 & 0.27 & 45 & 0.700 & 14.6 & 59 & 17.1 & 55 \\
+deep MLP & 0.212 & 0.18 & 50 & 0.16 & 61 & 0.629 & 13.9 & 59 & 14.0 & 61 \\
+TabPFN & \textbf{0.197} & 0.17 & 50 & 0.11 & 60 & \textbf{0.584} & 14.2 & 61 & 13.0 & 67 \\
+\bottomrule
+\end{tabular}
+\end{table}

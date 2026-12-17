@@ -1,0 +1,549 @@
+\newcommand{\NumAllInc}{11,386}
+\newcommand{\NumInc}{3,549}
+\newcommand{\NumImp}{546}
+\newcommand{\NumHours}{188}
+\newcommand{\NumRuns}{20}
+\newcommand{\NumSpeedFiles}{11,312}
+\newcommand{\RawGb}{12}
+\newcommand{\FirstDay}{29 October}
+\newcommand{\LastDay}{17 December}
+\newcommand{\NumReadingsMi}{179}
+\newcommand{\NumMessages}{333,110}
+\newcommand{\NumSensorsUsed}{7,971}
+\newcommand{\WarnAgeMed}{51}
+\newcommand{\ReadAgeMed}{203}
+\newcommand{\WarnAgePninety}{3}
+\newcommand{\PctBeforeStart}{91}
+\newcommand{\NumNoReading}{6}
+\newcommand{\SensorsMed}{5}
+\newcommand{\SectionMed}{1.2}
+\newcommand{\NumTrain}{2,171}
+\newcommand{\ImpTrain}{332}
+\newcommand{\NoImpTrain}{1,839}
+\newcommand{\PctImpTrain}{15}
+\newcommand{\DaysTrain}{9}
+\newcommand{\DaysWordTrain}{nine}
+\newcommand{\TrainFirstDay}{29 October}
+\newcommand{\TrainLastDay}{10 November}
+\newcommand{\LostMedTrain}{0.31}
+\newcommand{\TotalMedTrain}{26.1}
+\newcommand{\NumTest}{852}
+\newcommand{\ImpTest}{147}
+\newcommand{\NoImpTest}{705}
+\newcommand{\PctImpTest}{17}
+\newcommand{\DaysTest}{5}
+\newcommand{\DaysWordTest}{five}
+\newcommand{\TestFirstDay}{16 November}
+\newcommand{\TestLastDay}{11 December}
+\newcommand{\LostMedTest}{0.31}
+\newcommand{\TotalMedTest}{25.0}
+\newcommand{\NumLater}{526}
+\newcommand{\ImpLater}{67}
+\newcommand{\NoImpLater}{459}
+\newcommand{\PctImpLater}{13}
+\newcommand{\DaysLater}{6}
+\newcommand{\DaysWordLater}{six}
+\newcommand{\LaterFirstDay}{12 December}
+\newcommand{\LaterLastDay}{17 December}
+\newcommand{\LostMedLater}{0.38}
+\newcommand{\TotalMedLater}{29.6}
+\newcommand{\RateAcc}{32}
+\newcommand{\RateObs}{8}
+\newcommand{\RateStop}{9}
+\newcommand{\PrTest}{0.68}
+\newcommand{\RocTest}{0.90}
+\newcommand{\AccTest}{81}
+\newcommand{\PrecTest}{47}
+\newcommand{\RecTest}{84}
+\newcommand{\FoneTest}{0.60}
+\newcommand{\BalTest}{82}
+\newcommand{\HitsTest}{123}
+\newcommand{\FalseTest}{138}
+\newcommand{\AlarmsTest}{261}
+\newcommand{\PctAlarmsTest}{31}
+\newcommand{\PrGroupTest}{0.33}
+\newcommand{\RocGroupTest}{0.73}
+\newcommand{\PrRuleTest}{0.56}
+\newcommand{\PrRandomTest}{0.17}
+\newcommand{\PrMsgTest}{0.51}
+\newcommand{\PrPhysTest}{0.67}
+\newcommand{\PrLinearTest}{0.64}
+\newcommand{\PrTreeTest}{0.51}
+\newcommand{\PrPfnTest}{0.66}
+\newcommand{\PrDeepTest}{0.67}
+\newcommand{\AccAlwaysNo}{83}
+\newcommand{\PrLater}{0.71}
+\newcommand{\RocLater}{0.91}
+\newcommand{\AccLater}{88}
+\newcommand{\PrecLater}{52}
+\newcommand{\RecLater}{70}
+\newcommand{\FoneLater}{0.60}
+\newcommand{\BalLater}{80}
+\newcommand{\HitsLater}{47}
+\newcommand{\FalseLater}{43}
+\newcommand{\AlarmsLater}{90}
+\newcommand{\PctAlarmsLater}{17}
+\newcommand{\PrGroupLater}{0.34}
+\newcommand{\RocGroupLater}{0.80}
+\newcommand{\PrRuleLater}{0.60}
+\newcommand{\PrRandomLater}{0.13}
+\newcommand{\PrMsgLater}{0.38}
+\newcommand{\PrPhysLater}{0.71}
+\newcommand{\PrLinearLater}{0.71}
+\newcommand{\PrTreeLater}{0.63}
+\newcommand{\PrPfnLater}{0.71}
+\newcommand{\PrDeepLater}{0.71}
+\newcommand{\AccAlwaysNoLater}{87}
+\newcommand{\CvXgb}{0.61}
+\newcommand{\CvPfn}{0.63}
+\newcommand{\CvDeep}{0.62}
+\newcommand{\Threshold}{0.54}
+\newcommand{\DiffGroupTest}{$+0.35$}
+\newcommand{\CiGroupTest}{\mbox{[$+0.28$, $+0.43$]}}
+\newcommand{\DiffGroupLater}{$+0.37$}
+\newcommand{\CiGroupLater}{\mbox{[$+0.26$, $+0.47$]}}
+\newcommand{\DiffGroupBoth}{$+0.36$}
+\newcommand{\CiGroupBoth}{\mbox{[$+0.30$, $+0.42$]}}
+\newcommand{\CiDayGroup}{\mbox{[$+0.32$, $+0.40$]}}
+\newcommand{\DiffRuleTest}{$+0.12$}
+\newcommand{\CiRuleTest}{\mbox{[$+0.05$, $+0.18$]}}
+\newcommand{\DiffRuleLater}{$+0.10$}
+\newcommand{\CiRuleLater}{\mbox{[$+0.02$, $+0.18$]}}
+\newcommand{\DiffRuleBoth}{$+0.12$}
+\newcommand{\CiRuleBoth}{\mbox{[$+0.07$, $+0.17$]}}
+\newcommand{\CiDayRule}{\mbox{[$+0.08$, $+0.14$]}}
+\newcommand{\DiffSensTest}{$+0.17$}
+\newcommand{\CiSensTest}{\mbox{[$+0.08$, $+0.26$]}}
+\newcommand{\DiffSensLater}{$+0.32$}
+\newcommand{\CiSensLater}{\mbox{[$+0.22$, $+0.41$]}}
+\newcommand{\DiffSensBoth}{$+0.22$}
+\newcommand{\CiSensBoth}{\mbox{[$+0.15$, $+0.28$]}}
+\newcommand{\CiDaySens}{\mbox{[$+0.15$, $+0.33$]}}
+\newcommand{\DiffPhysTest}{$-0.01$}
+\newcommand{\CiPhysTest}{\mbox{[$-0.02$, $+0.00$]}}
+\newcommand{\DiffPhysLater}{$-0.01$}
+\newcommand{\CiPhysLater}{\mbox{[$-0.02$, $+0.01$]}}
+\newcommand{\DiffPhysBoth}{$-0.01$}
+\newcommand{\CiPhysBoth}{\mbox{[$-0.02$, $-0.00$]}}
+\newcommand{\CiDayPhys}{\mbox{[$-0.02$, $+0.00$]}}
+\newcommand{\DiffDeepTest}{$-0.01$}
+\newcommand{\CiDeepTest}{\mbox{[$-0.05$, $+0.02$]}}
+\newcommand{\DiffDeepLater}{$-0.00$}
+\newcommand{\CiDeepLater}{\mbox{[$-0.05$, $+0.03$]}}
+\newcommand{\DiffDeepBoth}{$-0.01$}
+\newcommand{\CiDeepBoth}{\mbox{[$-0.04$, $+0.02$]}}
+\newcommand{\CiDayDeep}{\mbox{[$-0.03$, $+0.01$]}}
+\newcommand{\DiffPfnTest}{$-0.02$}
+\newcommand{\CiPfnTest}{\mbox{[$-0.04$, $+0.01$]}}
+\newcommand{\DiffPfnLater}{$+0.00$}
+\newcommand{\CiPfnLater}{\mbox{[$-0.03$, $+0.03$]}}
+\newcommand{\DiffPfnBoth}{$-0.01$}
+\newcommand{\CiPfnBoth}{\mbox{[$-0.03$, $+0.01$]}}
+\newcommand{\CiDayPfn}{\mbox{[$-0.03$, $+0.01$]}}
+\newcommand{\DiffLostXgbMedTest}{$+0.181$}
+\newcommand{\CiLostXgbMedTest}{\mbox{[$+0.109$, $+0.264$]}}
+\newcommand{\DiffLostPfnMedTest}{$+0.205$}
+\newcommand{\CiLostPfnMedTest}{\mbox{[$+0.132$, $+0.289$]}}
+\newcommand{\DiffLostPfnXgbTest}{$+0.024$}
+\newcommand{\CiLostPfnXgbTest}{\mbox{[$+0.006$, $+0.043$]}}
+\newcommand{\DiffLostXgbMedLater}{$+0.190$}
+\newcommand{\CiLostXgbMedLater}{\mbox{[$+0.119$, $+0.275$]}}
+\newcommand{\DiffLostPfnMedLater}{$+0.205$}
+\newcommand{\CiLostPfnMedLater}{\mbox{[$+0.135$, $+0.288$]}}
+\newcommand{\DiffLostPfnXgbLater}{$+0.015$}
+\newcommand{\CiLostPfnXgbLater}{\mbox{[$-0.008$, $+0.034$]}}
+\newcommand{\DiffTotalXgbMedTest}{$+0.051$}
+\newcommand{\CiTotalXgbMedTest}{\mbox{[$-0.023$, $+0.127$]}}
+\newcommand{\DiffTotalPfnMedTest}{$+0.057$}
+\newcommand{\CiTotalPfnMedTest}{\mbox{[$-0.015$, $+0.130$]}}
+\newcommand{\DiffTotalPfnXgbTest}{$+0.006$}
+\newcommand{\CiTotalPfnXgbTest}{\mbox{[$-0.033$, $+0.043$]}}
+\newcommand{\DiffTotalXgbMedLater}{$+0.126$}
+\newcommand{\CiTotalXgbMedLater}{\mbox{[$-0.000$, $+0.247$]}}
+\newcommand{\DiffTotalPfnMedLater}{$+0.160$}
+\newcommand{\CiTotalPfnMedLater}{\mbox{[$+0.028$, $+0.279$]}}
+\newcommand{\DiffTotalPfnXgbLater}{$+0.032$}
+\newcommand{\CiTotalPfnXgbLater}{\mbox{[$-0.019$, $+0.080$]}}
+\newcommand{\LostErrMedTest}{0.32}
+\newcommand{\LostRtwoMedTest}{$-0.08$}
+\newcommand{\LostTwoMedTest}{27}
+\newcommand{\LostErrMedLater}{0.28}
+\newcommand{\LostRtwoMedLater}{$-0.06$}
+\newcommand{\LostTwoMedLater}{33}
+\newcommand{\LostErrXgbTest}{0.20}
+\newcommand{\LostRtwoXgbTest}{$0.74$}
+\newcommand{\LostTwoXgbTest}{46}
+\newcommand{\LostErrXgbLater}{0.18}
+\newcommand{\LostRtwoXgbLater}{$0.78$}
+\newcommand{\LostTwoXgbLater}{55}
+\newcommand{\LostErrPfnTest}{0.17}
+\newcommand{\LostRtwoPfnTest}{$0.80$}
+\newcommand{\LostTwoPfnTest}{50}
+\newcommand{\LostErrPfnLater}{0.11}
+\newcommand{\LostRtwoPfnLater}{$0.81$}
+\newcommand{\LostTwoPfnLater}{60}
+\newcommand{\LostErrLinTest}{0.27}
+\newcommand{\LostRtwoLinTest}{$0.76$}
+\newcommand{\LostTwoLinTest}{46}
+\newcommand{\LostErrLinLater}{0.17}
+\newcommand{\LostRtwoLinLater}{$0.81$}
+\newcommand{\LostTwoLinLater}{55}
+\newcommand{\NumLostTest}{147}
+\newcommand{\NumLostLater}{67}
+\newcommand{\TotalErrMedTest}{13.7}
+\newcommand{\TotalRtwoMedTest}{$-0.04$}
+\newcommand{\TotalTwoMedTest}{60}
+\newcommand{\TotalErrMedLater}{15.4}
+\newcommand{\TotalRtwoMedLater}{$0.12$}
+\newcommand{\TotalTwoMedLater}{46}
+\newcommand{\TotalErrXgbTest}{14.4}
+\newcommand{\TotalRtwoXgbTest}{$0.08$}
+\newcommand{\TotalTwoXgbTest}{63}
+\newcommand{\TotalErrXgbLater}{11.7}
+\newcommand{\TotalRtwoXgbLater}{$0.32$}
+\newcommand{\TotalTwoXgbLater}{60}
+\newcommand{\TotalErrPfnTest}{14.2}
+\newcommand{\TotalRtwoPfnTest}{$0.14$}
+\newcommand{\TotalTwoPfnTest}{61}
+\newcommand{\TotalErrPfnLater}{13.0}
+\newcommand{\TotalRtwoPfnLater}{$0.36$}
+\newcommand{\TotalTwoPfnLater}{67}
+\newcommand{\TotalErrLinTest}{16.0}
+\newcommand{\TotalRtwoLinTest}{$0.09$}
+\newcommand{\TotalTwoLinTest}{59}
+\newcommand{\TotalErrLinLater}{13.5}
+\newcommand{\TotalRtwoLinLater}{$0.28$}
+\newcommand{\TotalTwoLinLater}{66}
+\newcommand{\NumTotalTest}{147}
+\newcommand{\NumTotalLater}{67}
+\newcommand{\PrTypeAllTest}{0.68}
+\newcommand{\RocTypeAllTest}{0.90}
+\newcommand{\PrTypeAllLater}{0.71}
+\newcommand{\RocTypeAllLater}{0.91}
+\newcommand{\PrTypeAccTest}{0.74}
+\newcommand{\RocTypeAccTest}{0.87}
+\newcommand{\PrTypeAccLater}{0.80}
+\newcommand{\RocTypeAccLater}{0.85}
+\newcommand{\PrTypeObsTest}{0.58}
+\newcommand{\RocTypeObsTest}{0.86}
+\newcommand{\PrTypeObsLater}{0.58}
+\newcommand{\RocTypeObsLater}{0.96}
+\newcommand{\PrTypeStopTest}{0.59}
+\newcommand{\RocTypeStopTest}{0.92}
+\newcommand{\PrTypeStopLater}{0.55}
+\newcommand{\RocTypeStopLater}{0.83}
+\newcommand{\PrTypePeakTest}{0.75}
+\newcommand{\RocTypePeakTest}{0.87}
+\newcommand{\PrTypePeakLater}{0.79}
+\newcommand{\RocTypePeakLater}{0.88}
+\newcommand{\PrTypeOffTest}{0.48}
+\newcommand{\RocTypeOffTest}{0.90}
+\newcommand{\PrTypeOffLater}{0.53}
+\newcommand{\RocTypeOffLater}{0.89}
+\newcommand{\RocKindMin}{0.83}
+\newcommand{\RocKindMax}{0.96}
+\newcommand{\DayMin}{0.60}
+\newcommand{\DayMax}{1.00}
+\newcommand{\RocDayMin}{0.85}
+\newcommand{\RocDayMax}{1.00}
+\newcommand{\PrLabUnusualTest}{0.35}
+\newcommand{\RocLabUnusualTest}{0.81}
+\newcommand{\ShareLabUnusualTest}{12}
+\newcommand{\PrLabRateUnusualTest}{0.25}
+\newcommand{\PrLabUnusualLater}{0.47}
+\newcommand{\RocLabUnusualLater}{0.87}
+\newcommand{\ShareLabUnusualLater}{10}
+\newcommand{\PrLabRateUnusualLater}{0.25}
+\newcommand{\PrLabKmTest}{0.48}
+\newcommand{\RocLabKmTest}{0.82}
+\newcommand{\ShareLabKmTest}{15}
+\newcommand{\PrLabRateKmTest}{0.29}
+\newcommand{\PrLabKmLater}{0.64}
+\newcommand{\RocLabKmLater}{0.89}
+\newcommand{\ShareLabKmLater}{12}
+\newcommand{\PrLabRateKmLater}{0.34}
+\newcommand{\PrLabAfterTest}{0.58}
+\newcommand{\RocLabAfterTest}{0.88}
+\newcommand{\ShareLabAfterTest}{16}
+\newcommand{\PrLabRateAfterTest}{0.28}
+\newcommand{\PrLabAfterLater}{0.69}
+\newcommand{\RocLabAfterLater}{0.91}
+\newcommand{\ShareLabAfterLater}{13}
+\newcommand{\PrLabRateAfterLater}{0.34}
+\newcommand{\PrLabEasyTest}{0.76}
+\newcommand{\RocLabEasyTest}{0.90}
+\newcommand{\ShareLabEasyTest}{27}
+\newcommand{\PrLabRateEasyTest}{0.46}
+\newcommand{\PrLabEasyLater}{0.76}
+\newcommand{\RocLabEasyLater}{0.91}
+\newcommand{\ShareLabEasyLater}{18}
+\newcommand{\PrLabRateEasyLater}{0.43}
+\newcommand{\PrLabHardTest}{0.31}
+\newcommand{\RocLabHardTest}{0.86}
+\newcommand{\ShareLabHardTest}{5}
+\newcommand{\PrLabRateHardTest}{0.10}
+\newcommand{\PrLabHardLater}{0.56}
+\newcommand{\RocLabHardLater}{0.91}
+\newcommand{\ShareLabHardLater}{7}
+\newcommand{\PrLabRateHardLater}{0.25}
+\newcommand{\RocLabMin}{0.86}
+\newcommand{\RocLabMax}{0.92}
+\newcommand{\PrWaitZeroTest}{0.68}
+\newcommand{\LostWaitZeroTest}{0}
+\newcommand{\ShareWaitZeroTest}{0}
+\newcommand{\PrWaitZeroLater}{0.71}
+\newcommand{\LostWaitZeroLater}{0}
+\newcommand{\ShareWaitZeroLater}{0}
+\newcommand{\PrWaitFiveTest}{0.79}
+\newcommand{\LostWaitFiveTest}{491}
+\newcommand{\ShareWaitFiveTest}{8}
+\newcommand{\PrWaitFiveLater}{0.83}
+\newcommand{\LostWaitFiveLater}{279}
+\newcommand{\ShareWaitFiveLater}{8}
+\newcommand{\PrWaitTenTest}{0.84}
+\newcommand{\LostWaitTenTest}{1,033}
+\newcommand{\ShareWaitTenTest}{16}
+\newcommand{\PrWaitTenLater}{0.90}
+\newcommand{\LostWaitTenLater}{603}
+\newcommand{\ShareWaitTenLater}{18}
+\newcommand{\PrWaitFifteenTest}{0.89}
+\newcommand{\LostWaitFifteenTest}{1,557}
+\newcommand{\ShareWaitFifteenTest}{24}
+\newcommand{\PrWaitFifteenLater}{0.93}
+\newcommand{\LostWaitFifteenLater}{930}
+\newcommand{\ShareWaitFifteenLater}{28}
+\newcommand{\CovTotalFiveTest}{23}
+\newcommand{\CovGroupTotalFiveTest}{6}
+\newcommand{\CovRuleTotalFiveTest}{19}
+\newcommand{\CovBestTotalFiveTest}{49}
+\newcommand{\GainTotalFiveTest}{12}
+\newcommand{\GainCiTotalFiveTest}{\mbox{[3, 20]}}
+\newcommand{\HoursTotalTest}{6,441}
+\newcommand{\CovTotalFiveLater}{33}
+\newcommand{\CovGroupTotalFiveLater}{22}
+\newcommand{\CovRuleTotalFiveLater}{30}
+\newcommand{\CovBestTotalFiveLater}{65}
+\newcommand{\GainTotalFiveLater}{14}
+\newcommand{\GainCiTotalFiveLater}{\mbox{[1, 29]}}
+\newcommand{\HoursTotalLater}{3,382}
+\newcommand{\CovTotalTenTest}{37}
+\newcommand{\CovGroupTotalTenTest}{21}
+\newcommand{\CovRuleTotalTenTest}{29}
+\newcommand{\CovBestTotalTenTest}{68}
+\newcommand{\GainTotalTenTest}{15}
+\newcommand{\GainCiTotalTenTest}{\mbox{[5, 25]}}
+\newcommand{\CovTotalTenLater}{54}
+\newcommand{\CovGroupTotalTenLater}{38}
+\newcommand{\CovRuleTotalTenLater}{43}
+\newcommand{\CovBestTotalTenLater}{85}
+\newcommand{\GainTotalTenLater}{14}
+\newcommand{\GainCiTotalTenLater}{\mbox{[1, 29]}}
+\newcommand{\CovTotalTwentyTest}{57}
+\newcommand{\CovGroupTotalTwentyTest}{44}
+\newcommand{\CovRuleTotalTwentyTest}{54}
+\newcommand{\CovBestTotalTwentyTest}{89}
+\newcommand{\GainTotalTwentyTest}{14}
+\newcommand{\GainCiTotalTwentyTest}{\mbox{[3, 24]}}
+\newcommand{\CovTotalTwentyLater}{74}
+\newcommand{\CovGroupTotalTwentyLater}{63}
+\newcommand{\CovRuleTotalTwentyLater}{61}
+\newcommand{\CovBestTotalTwentyLater}{96}
+\newcommand{\GainTotalTwentyLater}{10}
+\newcommand{\GainCiTotalTwentyLater}{\mbox{[$-$5, 23]}}
+\newcommand{\CovTotalThirtyTest}{78}
+\newcommand{\CovGroupTotalThirtyTest}{55}
+\newcommand{\CovRuleTotalThirtyTest}{68}
+\newcommand{\CovBestTotalThirtyTest}{96}
+\newcommand{\GainTotalThirtyTest}{24}
+\newcommand{\GainCiTotalThirtyTest}{\mbox{[16, 31]}}
+\newcommand{\CovTotalThirtyLater}{86}
+\newcommand{\CovGroupTotalThirtyLater}{80}
+\newcommand{\CovRuleTotalThirtyLater}{73}
+\newcommand{\CovBestTotalThirtyLater}{99}
+\newcommand{\GainTotalThirtyLater}{5}
+\newcommand{\GainCiTotalThirtyLater}{\mbox{[$-$12, 18]}}
+\newcommand{\CovExtraFiveTest}{23}
+\newcommand{\CovGroupExtraFiveTest}{6}
+\newcommand{\CovRuleExtraFiveTest}{17}
+\newcommand{\CovBestExtraFiveTest}{58}
+\newcommand{\GainExtraFiveTest}{9}
+\newcommand{\GainCiExtraFiveTest}{\mbox{[$-$2, 20]}}
+\newcommand{\HoursExtraTest}{4,366}
+\newcommand{\CovExtraFiveLater}{33}
+\newcommand{\CovGroupExtraFiveLater}{20}
+\newcommand{\CovRuleExtraFiveLater}{31}
+\newcommand{\CovBestExtraFiveLater}{72}
+\newcommand{\GainExtraFiveLater}{14}
+\newcommand{\GainCiExtraFiveLater}{\mbox{[1, 30]}}
+\newcommand{\HoursExtraLater}{2,548}
+\newcommand{\CovExtraTenTest}{36}
+\newcommand{\CovGroupExtraTenTest}{23}
+\newcommand{\CovRuleExtraTenTest}{29}
+\newcommand{\CovBestExtraTenTest}{77}
+\newcommand{\GainExtraTenTest}{11}
+\newcommand{\GainCiExtraTenTest}{\mbox{[$-$2, 24]}}
+\newcommand{\CovExtraTenLater}{53}
+\newcommand{\CovGroupExtraTenLater}{37}
+\newcommand{\CovRuleExtraTenLater}{41}
+\newcommand{\CovBestExtraTenLater}{90}
+\newcommand{\GainExtraTenLater}{14}
+\newcommand{\GainCiExtraTenLater}{\mbox{[$-$1, 30]}}
+\newcommand{\CovExtraTwentyTest}{57}
+\newcommand{\CovGroupExtraTwentyTest}{49}
+\newcommand{\CovRuleExtraTwentyTest}{52}
+\newcommand{\CovBestExtraTwentyTest}{94}
+\newcommand{\GainExtraTwentyTest}{8}
+\newcommand{\GainCiExtraTwentyTest}{\mbox{[$-$7, 22]}}
+\newcommand{\CovExtraTwentyLater}{71}
+\newcommand{\CovGroupExtraTwentyLater}{62}
+\newcommand{\CovRuleExtraTwentyLater}{58}
+\newcommand{\CovBestExtraTwentyLater}{99}
+\newcommand{\GainExtraTwentyLater}{7}
+\newcommand{\GainCiExtraTwentyLater}{\mbox{[$-$13, 22]}}
+\newcommand{\CovExtraThirtyTest}{80}
+\newcommand{\CovGroupExtraThirtyTest}{61}
+\newcommand{\CovRuleExtraThirtyTest}{64}
+\newcommand{\CovBestExtraThirtyTest}{99}
+\newcommand{\GainExtraThirtyTest}{17}
+\newcommand{\GainCiExtraThirtyTest}{\mbox{[9, 25]}}
+\newcommand{\CovExtraThirtyLater}{83}
+\newcommand{\CovGroupExtraThirtyLater}{81}
+\newcommand{\CovRuleExtraThirtyLater}{69}
+\newcommand{\CovBestExtraThirtyLater}{100}
+\newcommand{\GainExtraThirtyLater}{2}
+\newcommand{\GainCiExtraThirtyLater}{\mbox{[$-$19, 18]}}
+\newcommand{\CovLostFiveTest}{59}
+\newcommand{\CovGroupLostFiveTest}{9}
+\newcommand{\CovRuleLostFiveTest}{46}
+\newcommand{\CovBestLostFiveTest}{88}
+\newcommand{\GainLostFiveTest}{41}
+\newcommand{\GainCiLostFiveTest}{\mbox{[12, 68]}}
+\newcommand{\HoursLostTest}{204}
+\newcommand{\CovLostFiveLater}{63}
+\newcommand{\CovGroupLostFiveLater}{27}
+\newcommand{\CovRuleLostFiveLater}{52}
+\newcommand{\CovBestLostFiveLater}{87}
+\newcommand{\GainLostFiveLater}{38}
+\newcommand{\GainCiLostFiveLater}{\mbox{[12, 64]}}
+\newcommand{\HoursLostLater}{60}
+\newcommand{\CovLostTenTest}{72}
+\newcommand{\CovGroupLostTenTest}{16}
+\newcommand{\CovRuleLostTenTest}{60}
+\newcommand{\CovBestLostTenTest}{98}
+\newcommand{\GainLostTenTest}{39}
+\newcommand{\GainCiLostTenTest}{\mbox{[11, 66]}}
+\newcommand{\CovLostTenLater}{85}
+\newcommand{\CovGroupLostTenLater}{64}
+\newcommand{\CovRuleLostTenLater}{82}
+\newcommand{\CovBestLostTenLater}{100}
+\newcommand{\GainLostTenLater}{32}
+\newcommand{\GainCiLostTenLater}{\mbox{[7, 57]}}
+\newcommand{\CovLostTwentyTest}{87}
+\newcommand{\CovGroupLostTwentyTest}{62}
+\newcommand{\CovRuleLostTwentyTest}{91}
+\newcommand{\CovBestLostTwentyTest}{100}
+\newcommand{\GainLostTwentyTest}{23}
+\newcommand{\GainCiLostTwentyTest}{\mbox{[7, 48]}}
+\newcommand{\CovLostTwentyLater}{99}
+\newcommand{\CovGroupLostTwentyLater}{78}
+\newcommand{\CovRuleLostTwentyLater}{96}
+\newcommand{\CovBestLostTwentyLater}{100}
+\newcommand{\GainLostTwentyLater}{22}
+\newcommand{\GainCiLostTwentyLater}{\mbox{[8, 43]}}
+\newcommand{\CovLostThirtyTest}{94}
+\newcommand{\CovGroupLostThirtyTest}{75}
+\newcommand{\CovRuleLostThirtyTest}{97}
+\newcommand{\CovBestLostThirtyTest}{100}
+\newcommand{\GainLostThirtyTest}{20}
+\newcommand{\GainCiLostThirtyTest}{\mbox{[8, 39]}}
+\newcommand{\CovLostThirtyLater}{100}
+\newcommand{\CovGroupLostThirtyLater}{82}
+\newcommand{\CovRuleLostThirtyLater}{98}
+\newcommand{\CovBestLostThirtyLater}{100}
+\newcommand{\GainLostThirtyLater}{15}
+\newcommand{\GainCiLostThirtyLater}{\mbox{[4, 36]}}
+\newcommand{\PctLostOfTotalTest}{3}
+\newcommand{\PctLostOfTotalLater}{2}
+\newcommand{\PrArrRightTest}{0.68}
+\newcommand{\RocArrRightTest}{0.90}
+\newcommand{\PrArrRightLater}{0.71}
+\newcommand{\RocArrRightLater}{0.91}
+\newcommand{\PrArrRepTest}{0.75}
+\newcommand{\RocArrRepTest}{0.91}
+\newcommand{\PrArrRepLater}{0.82}
+\newcommand{\RocArrRepLater}{0.94}
+\newcommand{\PrArrUseTest}{0.65}
+\newcommand{\RocArrUseTest}{0.88}
+\newcommand{\PrArrUseLater}{0.73}
+\newcommand{\RocArrUseLater}{0.91}
+\newcommand{\DiffArrUseTest}{$-0.09$}
+\newcommand{\CiArrUseTest}{\mbox{[$-0.15$, $-0.04$]}}
+\newcommand{\DiffArrRepTest}{$+0.07$}
+\newcommand{\CiArrRepTest}{\mbox{[$+0.01$, $+0.12$]}}
+\newcommand{\DiffArrUseLater}{$-0.09$}
+\newcommand{\CiArrUseLater}{\mbox{[$-0.15$, $-0.03$]}}
+\newcommand{\DiffArrRepLater}{$+0.10$}
+\newcommand{\CiArrRepLater}{\mbox{[$+0.05$, $+0.16$]}}
+\newcommand{\SeedMinTest}{0.65}
+\newcommand{\SeedMaxTest}{0.68}
+\newcommand{\SeedMeanTest}{0.66}
+\newcommand{\DaysOneTest}{0.57}
+\newcommand{\DaysTwoTest}{0.62}
+\newcommand{\DaysFiveTest}{0.67}
+\newcommand{\DaysEightTest}{0.67}
+\newcommand{\DaysAllTest}{0.68}
+\newcommand{\BrierRawTest}{0.138}
+\newcommand{\GapRawTest}{0.18}
+\newcommand{\BrierCalTest}{0.090}
+\newcommand{\GapCalTest}{0.04}
+\newcommand{\BrierPfnTest}{0.089}
+\newcommand{\GapPfnTest}{0.02}
+\newcommand{\BrierRateTest}{0.127}
+\newcommand{\GapRateTest}{0.01}
+\newcommand{\SeedMinLater}{0.70}
+\newcommand{\SeedMaxLater}{0.73}
+\newcommand{\SeedMeanLater}{0.72}
+\newcommand{\DaysOneLater}{0.64}
+\newcommand{\DaysTwoLater}{0.65}
+\newcommand{\DaysFiveLater}{0.71}
+\newcommand{\DaysEightLater}{0.71}
+\newcommand{\DaysAllLater}{0.71}
+\newcommand{\BrierRawLater}{0.085}
+\newcommand{\GapRawLater}{0.10}
+\newcommand{\BrierCalLater}{0.065}
+\newcommand{\GapCalLater}{0.03}
+\newcommand{\BrierPfnLater}{0.064}
+\newcommand{\GapPfnLater}{0.02}
+\newcommand{\BrierRateLater}{0.093}
+\newcommand{\GapRateLater}{0.03}
+\newcommand{\TypeChanged}{81}
+\newcommand{\TypeChangedTest}{19}
+\newcommand{\TypeChangedImpTest}{8}
+\newcommand{\TypeOursTest}{0.678}
+\newcommand{\TypeRepTest}{0.680}
+\newcommand{\ExWarnSec}{46}
+\newcommand{\ExReadSec}{198}
+\newcommand{\ExVh}{27}
+\newcommand{\ExPeakSec}{232}
+\newcommand{\ExPeakMin}{5}
+\newcommand{\TreeTest}{89}
+\newcommand{\TreeLater}{93}
+\newcommand{\OtherN}{521}
+\newcommand{\OtherDays}{10}
+\newcommand{\OtherShare}{30}
+\newcommand{\OtherShareNo}{4}
+\newcommand{\OtherNever}{31}
+\newcommand{\OtherHalf}{28}
+\newcommand{\OtherVh}{5,829}
+\newcommand{\OtherOwnVh}{21,947}
+\newcommand{\OtherPct}{27}
+\newcommand{\OtherMed}{3.5}
+\newcommand{\OtherOwnMed}{25.6}
+\newcommand{\XgbDepth}{4}
+\newcommand{\XgbRate}{0.017}
+\newcommand{\XgbSub}{0.73}
+\newcommand{\XgbCol}{0.58}
+\newcommand{\XgbChild}{8}
+\newcommand{\CaseHitP}{0.64}
+\newcommand{\CaseMissP}{0.25}
+\newcommand{\CaseFalseAlarmP}{0.93}
